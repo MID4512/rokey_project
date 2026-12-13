@@ -1,0 +1,6 @@
+__pycache__/
+arm/build/
+arm/install/
+arm/log/
+ui/data/
+logs/
